@@ -14,10 +14,10 @@ As a start, I will be using data from all regattas rowed on ‘De Bosbaan’ in 
 * How did his/her times improve?
 
 As the website develops it would be possible to add additional features, like:
-
 * Show the weather data at the day of the regatta
 * Add other regattas to the dataset
 
+### Data
 Dutch rowing regatta data is available on two websites:
 * https://time-team.nl/informatie/uitslagen 
 * http://uitslagen.knrb.nl/nl/
