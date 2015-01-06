@@ -13,9 +13,9 @@ As a start, I will be using data from all regattas rowed on ‘De Bosbaan’ in 
    
 ##### Select a person:
 * Show his/her race history
-**Which regatta (date)
-**Finishing time
-**With whom
+* Which regatta (date)
+* Finishing time
+* With whom
 
 As the website develops it will be possible to add additional features, like:
 * Show the weather data at the day of the regatta
