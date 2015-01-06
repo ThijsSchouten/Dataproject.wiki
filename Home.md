@@ -5,11 +5,11 @@ Rowing results differ greatly as races are influenced by many weather factors. T
 
 As a start, I will be using data from all regattas rowed on ‘De Bosbaan’ in Amsterdam during season ‘13-‘14. The site should, at the very minimum, support the following explorations:
 
-### Select a regatta:
+##### Select a regatta:
 * Show average FBT percentage of the entire regatta (to be able to compare how ‘fast’ different regattas have been)
 * Show FBT percentages per regatta field – allowing users to compare a field’s results versus the average regatta result.
    
-### Select a person:
+##### Select a person:
 * Show his/her race history (won which regatta at which year in what time).
 * How did his/her times improve?
 
