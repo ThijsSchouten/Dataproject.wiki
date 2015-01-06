@@ -14,7 +14,7 @@ As a start, I will be using data from all regattas rowed on ‘De Bosbaan’ in 
 ##### Select a person:
 * Show his/her race history (won which regatta at which year in what time).
 
-As the website develops it would be possible to add additional features, like:
+As the website develops it will be possible to add additional features, like:
 * Show the weather data at the day of the regatta
 * Add other regattas to the dataset
 
@@ -26,7 +26,7 @@ Dutch rowing regatta data is available on two websites:
 Weather data is available on:
 * http://www.knmi.nl/klimatologie/daggegevens/selectie.cgi 
 
-
+### Obstacles
 * Not sure whether the sites containing the rowing regatta results are (easily) scrape-able.  
 * The weather can easily change during the day. Therefore, comparing the race results to the weather data might not be as accurate. Still, it’s better than not doing so. 
 
