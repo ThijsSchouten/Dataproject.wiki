@@ -17,6 +17,7 @@ As a start, I will be using data from all regattas rowed on ‘De Bosbaan’ in 
 As the website develops it will be possible to add additional features, like:
 * Show the weather data at the day of the regatta
 * Add other regattas to the dataset
+* Show a trend in boat-type popularity
 
 ### Data
 Dutch rowing regatta data is available on two websites:
