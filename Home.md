@@ -18,6 +18,7 @@ As the website develops it will be possible to add additional features, like:
 * Show the weather data at the day of the regatta
 * Add other regattas to the dataset
 * Show a trend in boat-type popularity
+* Show a trend in M, LM, W, LW participations
 
 ### Data
 Dutch rowing regatta data is available on two websites:
