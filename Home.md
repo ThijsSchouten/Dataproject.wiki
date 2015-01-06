@@ -12,7 +12,10 @@ As a start, I will be using data from all regattas rowed on ‘De Bosbaan’ in 
 * Show FBT percentages per regatta field – allowing users to compare a field’s results versus the average regatta result.
    
 ##### Select a person:
-* Show his/her race history (won which regatta at which year in what time).
+* Show his/her race history
+**Which regatta (date)
+**Finishing time
+**With whom
 
 As the website develops it will be possible to add additional features, like:
 * Show the weather data at the day of the regatta
