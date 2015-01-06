@@ -4,20 +4,16 @@ The projects’ goal is to scrape Dutch rowing regatta data from the web and use
 Rowing results differ greatly as races are influenced by many (mainly weather) factors. To be able to compare races at an Olympic level, it is common to judge results on their percentage compared to the world’s best time (WBT). But: to compare a lightweight novice to an Olympic heavyweight would not be that useful. Therefore, comparing races based on the fastest time rowed in a certain field would make more sense. (The field’s best time in the dataset, **FBT** from now on)
 
 ### Functionality
-
 As a start, I will be using data from all regattas rowed on ‘De Bosbaan’ in Amsterdam during season ‘13-‘14. The site should, at the very minimum, support the following explorations:
-
 ##### Select a regatta:
 * Show average FBT percentage of the entire regatta (to be able to compare how ‘fast’ different regattas have been)
 * Show FBT percentages per regatta field – allowing users to compare a field’s results versus the average regatta result.
-   
 ##### Select a person:
 * Show his/her race history (Which regatta, when, with whom, finishing time)
 
 As the website develops it will be possible to add additional features, like:
 * Show the weather data at the day of the regatta
 * Find which lanes were most likely to win a race 
-
 * Add other regattas to the dataset
 * Show a trend in boat-type popularity
 * Show a trend in M, LM, W, LW participations
