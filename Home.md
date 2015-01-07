@@ -25,6 +25,8 @@ As the website develops it will be possible to add additional features, like:
 
 For the average FBT of all regattas a simple bar graph could do. When one would click on an individual regatta, the graph should change into something like this: 
 
+![FBT graph](https://github.com/ThijsSchouten/Dataproject/img/veldscore.jpg)
+
 (note: LN2x, SA8+ etc are the names of different fields in rowing- which I'll explain on the website)
 
 
@@ -40,5 +42,4 @@ Weather data is available on:
 First off, the data is available. Yet, it will definitely be a problem scraping it as the dataset is quite big. Especially the data on time-team is formatted with many td's without obvious id's.
 
 One of the additional features, weather data, is almost impossible to find for the exact time a heat has been rowed. The weather can easily change during the day. Therefore, comparing the race results to 'global' weather data might not be as accurate. Still, it’s better than not doing so. 
-
 
