@@ -33,7 +33,7 @@ Weather data is available on:
 * http://www.knmi.nl/klimatologie/daggegevens/selectie.cgi 
 
 ## Obstacles
-First off, the data is available. Yet, it will definitely be a problem scraping it as the dataset is quite big. Especially the data on time-team is formatted with many <td>'s without obvious id's.
+First off, the data is available. Yet, it will definitely be a problem scraping it as the dataset is quite big. Especially the data on time-team is formatted with many td's without obvious id's.
 
 One of the additional features, weather data, is almost impossible to find for the exact time a heat has been rowed. The weather can easily change during the day. Therefore, comparing the race results to 'global' weather data might not be as accurate. Still, it’s better than not doing so. 
 
