@@ -23,6 +23,10 @@ As the website develops it will be possible to add additional features, like:
 
 ## Examples
 
+For the average FBT of all regattas a simple bar graph could do. When one would click on an individual regatta, the graph should change into something like this: 
+
+(note: LN2x, SA8+ etc are the names of different fields in rowing- which I'll explain on the website)
+
 
 ## Data
 Dutch rowing regatta data is available on two websites:
