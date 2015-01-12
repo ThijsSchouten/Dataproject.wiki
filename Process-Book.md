@@ -1,8 +1,11 @@
 ##### mo 1/12/2015
-* ToDo today
+Write / edit time-team scraper
+*Scrape heat links from regattas
+*Scrape data from heats
+*Write data to CSV
 
 ##### tu 1/13/2015
-* ToDo today
+*Additional: get crew data (names)
 
 ##### we 1/14/2015
 * ToDo today
