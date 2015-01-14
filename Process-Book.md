@@ -2,15 +2,14 @@
 Write / edit time-team scraper
 * Scrape heat links from regattas
 * Scrape data from heats (regatta/date/splits(500m time etc)/clubname/lane/etc.)
-* Write data to JSON
 
 ##### tu 1/13/2015
-* Finish data scraper
 * Get crew data (names)
+* Write data to JSON
 
 ##### we 1/14/2015
-ToDo:
-* Finish data scraper (again :()
+* Scrape one regatta (NSRF-slot/2014) and verify
+* Try to load the json data in website
 
 ##### th 1/15/2015
 * ToDo today
