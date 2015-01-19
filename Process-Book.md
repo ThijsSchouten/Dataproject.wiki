@@ -18,3 +18,14 @@ Write / edit time-team scraper
 * Edit scraper, found a better way to format the JSON
 * Make first vizualisation work with it
 * Start heat advantage viz
+
+##### mo 1/17/2015
+* Heat advantage vizualisation
+
+##### tu 1/18/2015
+
+##### we 1/19/2015
+
+##### th 1/20/2015
+
+##### fr 1/21/2015
