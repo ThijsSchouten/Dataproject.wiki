@@ -12,7 +12,9 @@ Write / edit time-team scraper
 * Try to load the json data in website
 
 ##### th 1/15/2015
-* ToDo today
+* Make first vizualisation (barchart of heats)
 
 ##### fr 1/16/2015
-* ToDo today
+* Edit scraper, found a better way to format the JSON
+* Make first vizualisation work with it
+* Start heat advantage viz
