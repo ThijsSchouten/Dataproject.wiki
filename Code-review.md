@@ -22,21 +22,21 @@
 `Naam en Achternaam`
 
 #### Documentation
-* Names:
-* Headers:
-* Comments:
+* Names(3): Duidelijke namen.
+* Headers(3): Duidelijk, maar te uitgebreid
+* Comments(3.5): Geregeled en gestructureerd
 
 #### Presentation
-* Layout:
-* Formatting:
+* Layout(2.5): Alles staat in functies, is dit nodig? 
+* Formatting(3):
 
 #### Algorithms
-* Flow:
-* Expressions:
+* Flow(3):
+* Expressions(3):
 
 #### Structure
-* Decomposition:
-* Modularization:
+* Decomposition(2): Stukken code kunnen worden overgenomen met een simpele loop. 
+* Modularization(3): Qua modulaire code zijn de functies erg goed. Niet altijd altijd zijn de parameters duidelijk
 
 ## Review 28/01/2015
 `Naam en Achternaam`
