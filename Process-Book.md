@@ -20,11 +20,16 @@ Write / edit time-team scraper
 * Start heat advantage viz
 
 ##### mo 1/17/2015
-* Heat advantage vizualisation
+* Heat advantage vizualisation, second version
 
 ##### tu 1/18/2015
+* Regatta overview vizualisation, first version
+* Scrape additional regattas
 
 ##### we 1/19/2015
+* Update scraper (iteration nr.. 9129381023)
+* Code reviews
+* Rewrite basic vizualisations
 
 ##### th 1/20/2015
 
