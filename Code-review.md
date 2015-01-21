@@ -1,20 +1,40 @@
-#  Review 1 
-###### 14/01/2015 | Olivier van Holthe
+## Review 14/01/2015
+`Olivier van Holthe`
 
-****Names:
+#### Documentation
+* Names:
+* Headers:
+* Comments:
 
-Headers:
+#### Presentation
+* Layout:
+* Formatting:
 
-Comments:
+#### Algorithms
+* Flow:
+* Expressions:
 
-Layout:
+#### Structure
+* Decomposition:
+* Modularization:
 
-Formatting:
+## Review 21/01/2015
+`Olivier van Holthe`
 
-Flow:
+#### Documentation
+* Names:
+* Headers:
+* Comments:
 
-Expressions:
+#### Presentation
+* Layout:
+* Formatting:
 
-Decomposition:
+#### Algorithms
+* Flow:
+* Expressions:
 
-Modularization:
+#### Structure
+* Decomposition:
+* Modularization:
+
