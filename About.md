@@ -20,7 +20,7 @@ Third:
 
 ![FBT graph](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/lane_adv.PNG)
 
-This last graph is about something a lot of rowers wonder about: is there any lane advantage? Depending on the wind/temperature, some lanes are faster than others. Sometimes this results in obvious differences though it is hard to actually prove it. This visualization attempts to do so. (But does lack the “real” statistics)
+This last graph is about something a lot of rowers wonder about: is there any lane advantage on windy days? Depending on the wind/temperature, some lanes are faster than others. Sometimes this results in obvious differences though it is hard to actually prove it. This visualization attempts to do so. (But does lack the “real” statistics)
 A wind-rose shows the average wind-direction and speed during that day. The graph’s Y access shows the time a race has started. The x axis shows the different lanes. Each dot represents a team. The dot’s radius shows the finishing position of the crew. The biggest dot represents the no.1, the smallest the no. last. 
 
 ## Data
