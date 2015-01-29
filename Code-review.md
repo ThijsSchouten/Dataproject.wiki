@@ -1,3 +1,5 @@
+Note: Code reviews in Dutch.
+
 ## Review 14/01/2015
 `Olivier van Holthe`
 
