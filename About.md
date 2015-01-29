@@ -13,6 +13,7 @@ Second:
 ![FBT graph](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/regatta_scores.PNG)
 
 Rowing results differ greatly as races are influenced by many factors. To be able to compare races, it is common to judge results on their percentage compared to the field’s best time. But: to compare a lightweight novice to an Olympic heavyweight would not be that useful. Therefore, comparing races based on the fastest time rowed in a certain field would make more sense. (Found on the Y-axis). 
+
 This visualization started as a point-cloud. By adding the vertical bars it became easier to “group” the different crews in a heat. Data about the boats can now be seen by hovering over the dots. The horizontal lines show the averages of the day, and the entire regatta. This can be used to compare different regattas.
 
 Third:
