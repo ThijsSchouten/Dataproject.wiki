@@ -39,7 +39,7 @@
 * Modularization(3): Qua modulaire code zijn de functies erg goed. Niet altijd altijd zijn de parameters duidelijk
 
 ## Review 28/01/2015
-`Naam en Achternaam`
+`Sofia Tilon`
 
 #### Documentation
 * Names:
