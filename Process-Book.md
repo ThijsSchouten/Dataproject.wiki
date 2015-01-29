@@ -48,4 +48,9 @@ Write / edit time-team scraper
 * Design windrose
 
 ##### we 1/28/2015
-* 
+* Add stats to regatta graph
+* Make windrose interactive
+* Update text 
+
+##### do 2/28/2015
+* Finishing touches..
