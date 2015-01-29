@@ -34,7 +34,7 @@ Weather data is free to download from:
 
 ## Reflect
 
-Though I'm not disappointed - I expected to do a bit more during this project. Maybe really focus on two of even one graph and make them work very well instead of this.
+Though I'm not disappointed - I expected to do a bit more during this project. Maybe really focus on two or even one visualization. Make one work very well instead of three that can definitely be improved.
 
 Code-wise there are definitely some things I would change next time. 
 * Load the JSON data once, not every time it is needed. 
