@@ -1,16 +1,16 @@
 # Data exploration tool for Dutch rowing regattas.
 ## Goal 
-The projects’ goal is to scrape Dutch rowing regatta data from the web and use it to create an interactive website allowing various types of data exploration.
+The projects’ goal is to scrape Dutch rowing regatta data from the web and use it to create an interactive website allowing people to become more familiar with rowing data.
 
 ## Context
-Rowing results differ greatly as races are influenced by many factors. To be able to compare races, it is common to judge results on their percentage compared to the fields best time (best time). But: to compare a lightweight novice to an Olympic heavyweight would not be that useful. Therefore, comparing races based on the fastest time rowed in a certain field would make more sense. (The field’s best time in the dataset, **FBT** from now on).
+Rowing results differ greatly as races are influenced by many factors. To be able to compare races, it is common to judge results on their percentage compared to the fields best time (best time). But: to compare a lightweight novice to an Olympic heavyweight would not be that useful. Therefore, comparing races based on the fastest time rowed in a certain field would make more sense. (The field’s best time in the dataset, **FBT** from now on). 
 
 ## Functionality
 The website contains three visualizations, the first:
 
 ![FBT graph](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/regatta_scores.PNG)
 
-This visualization allows a user to compare crews based on the absolute finishing time. A maximum of three races can be added. The Y-scale changes to fit the domain of all the displayed races. Hovering over the races will show the absolute time rowed in addition to the names of people in the boat. 
+This visualization allows a user to compare crews based on their absolute finishing times. A maximum of three races can be added. The Y-scale changes to fit the domain of all the displayed races. Hovering over the races will show the absolute time rowed in addition to the names of people in the boat. 
 
 Second:
 
