@@ -40,8 +40,9 @@ Code-wise there are some things I would change next time
 * Load the JSON data once, not every time it is needed. 
 * Instead of reloading an entire page, make the graph “transition” to the new state. This is way easier on the eyes. (And looks pretty)
 * Focus more on the visualizations, less on text. (As this does take a lot of time)
+
 Other ideas:
-Try to get access to the databases, instead of scraping the pages.
+* Try to get access to the databases, instead of scraping the pages.
 
 Possible other functionalities:
 * Show a person’s race history (Which regatta, when, with whom, finishing time)
