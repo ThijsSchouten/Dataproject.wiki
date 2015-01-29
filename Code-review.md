@@ -42,20 +42,20 @@
 `Sofia Tilon`
 
 #### Documentation
-* Names:
-* Headers:
-* Comments:
+* Names: (3) Duidelijk maar soms wat lang
+* Headers: (3) Headers geven de functie van een module goed aan
+* Comments: (2/3) De comments zijn vrij regelmatig en lezen prima. Sommige stukken missen er comments.
 
 #### Presentation
-* Layout:
-* Formatting:
+* Layout: (3) Duidelijke structuur die makkelijk door code heen leest
+* Formatting: (3) Indents/line breaks en spacing is overal op een zelfde manier gebruikt 
 
 #### Algorithms
-* Flow:
-* Expressions:
+* Flow: (2-3) Simple, aantal uitzonderingen maar weinig. 
+* Expressions: (3) Data types zijn duidelijk, expressions ook. Weinig omslachtige functionaliteit.
 
 #### Structure
-* Decomposition:
-* Modularization:
+* Decomposition: (3) Aantal "routines" voeren erg veel uit- en er worden een aantal variablen gedeeld.
+* Modularization: (4) Duidelijk opgedeeld in modules die verschillende functies binnen de code aanduiden.
 
 
