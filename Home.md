@@ -3,9 +3,27 @@
 The projects’ goal is to scrape Dutch rowing regatta data from the web and use it to create an interactive website allowing various types of data exploration.
 
 ## Context
-Rowing results differ greatly as races are influenced by many (mainly weather) factors. To be able to compare races at an Olympic level, it is common to judge results on their percentage compared to the world’s best time (WBT). But: to compare a lightweight novice to an Olympic heavyweight would not be that useful. Therefore, comparing races based on the fastest time rowed in a certain field would make more sense. (The field’s best time in the dataset, **FBT** from now on). //EDIT: how to calculate FBT - from speed?
+Rowing results differ greatly as races are influenced by many factors. To be able to compare races, it is common to judge results on their percentage compared to the fields best time (best time). But: to compare a lightweight novice to an Olympic heavyweight would not be that useful. Therefore, comparing races based on the fastest time rowed in a certain field would make more sense. (The field’s best time in the dataset, **FBT** from now on).
 
 ## Functionality
+The website contains three visualizations, the first:
+
+![FBT graph](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/regatta_scores.PNG)
+
+This visualization allows a user to compare crews based on the absolute finishing time. A maximum of three races can be added. The Y-scale changes to fit the domain of all the displayed races. Hovering over the races will show the absolute time rowed in addition to the names of people in the boat. 
+
+Second:
+
+![FBT graph](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/regatta_scores.PNG)
+
+absabdabasdbasbdasd
+
+Third:
+
+![FBT graph](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/lane_adv.PNG)
+
+This last graph is about something a lot of rowers wonder about: is there any lane advantage? Depending on the wind/temperature, some lanes are faster than others. Sometimes this results in obvious differences. Though it is hard to actually "show" it. This graphs attempts to do so. 
+
 As a start, I will be using data from all regattas rowed on ‘De Bosbaan’ in Amsterdam during season ‘13-‘14. The site should, at the very minimum, support the following explorations:
 ##### Select a regatta:
 * Show average FBT percentage of the entire regatta (to be able to compare how ‘fast’ different regattas have been)
