@@ -4,13 +4,13 @@ The projects’ goal is to scrape Dutch rowing regatta data from the web and use
 ## Functionality
 The website supports three visualizations, the first:
 
-![FBT graph]( https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/heat_comparison.PNG)
+![Heat Comparison]( https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/heat_comparison.PNG)
 
 This visualization allows a user to compare crews based on their absolute finishing times. A maximum of three races can be added. The Y-scale changes to fit the domain of all the displayed races. Hovering over the races will show the absolute time rowed in addition to the names of people in the boat. A lower bar means a better score. This is a bit counter-intuitive. The x-axis is sorted based on the lane a crew starts in.  
 
 Second:
 
-![FBT graph](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/regatta_scores.PNG)
+![Regatta Results](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/regatta_scores.PNG)
 
 Rowing results differ greatly as races are influenced by many factors. To be able to compare races, it is common to judge results on their percentage compared to the field’s best time. But: to compare a lightweight novice to an Olympic heavyweight would not be that useful. Therefore, comparing races based on the fastest time rowed in a certain field would make more sense. (Found on the Y-axis). 
 
@@ -18,7 +18,7 @@ This visualization started as a point-cloud. By adding the vertical bars it beca
 
 Third:
 
-![FBT graph](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/lane_adv.PNG)
+![Lane Advantage](https://raw.githubusercontent.com/ThijsSchouten/Dataproject/master/img/lane_adv.PNG)
 
 This last graph is about something a lot of rowers wonder about: is there any lane advantage on windy days? Depending on the wind/temperature, some lanes are faster than others. Sometimes this results in obvious differences though it is hard to actually prove it. This visualization attempts to do so. (But does lack the “real” statistics)
 A wind-rose shows the average wind-direction and speed during that day. The graph’s Y access shows the time a race has started. The x axis shows the different lanes. Each dot represents a team. The dot’s radius shows the finishing position of the crew. The biggest dot represents the no.1, the smallest the no. last. 
