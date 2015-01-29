@@ -19,7 +19,7 @@
 * Modularization (3): De header-extract functie is niet de allermooiste oplossing voor het probleem, maar zou wel al een stukje compacter kunnen worden gemaakt. Verwerk bijvoorbeeld de if block onderaan in het stuk code daarboven.
 
 ## Review 21/01/2015
-`Naam en Achternaam`
+`George`
 
 #### Documentation
 * Names(3): Duidelijke namen.
