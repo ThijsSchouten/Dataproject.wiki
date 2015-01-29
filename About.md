@@ -36,7 +36,7 @@ Weather data is free to download from:
 
 Though I'm not disappointed - I expected to do a bit more during this project. Maybe really focus on two or even one visualization. Make one work very well instead of three that can definitely be improved.
 
-Code-wise there are definitely some things I would change next time. 
+Code-wise there are some things I would change next time
 * Load the JSON data once, not every time it is needed. 
 * Instead of reloading an entire page, make the graph “transition” to the new state. This is way easier on the eyes. (And looks pretty)
 * Focus more on the visualizations, less on text. (As this does take a lot of time)
